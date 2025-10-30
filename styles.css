@@ -1,0 +1,339 @@
+/* =================== GLOBAL STYLES =================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    color: #333;
+    line-height: 1.4;
+    min-height: 100vh;
+}
+
+/* =================== POSTER CONTAINER =================== */
+/* This is your A0 canvas: 841mm x 1189mm (scaled for screen) */
+.poster-container {
+    width: 841px;
+    min-height: 1189px;
+    background-color: #FFFFFF;
+    border: 1px solid #333;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+}
+
+/* =================== HEADER SECTION =================== */
+.poster-header {
+    padding: 30px 40px;
+    text-align: center;
+    border-bottom: 5px solid #00c476;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    background-color: #ffffff;
+    gap: 30px;
+}
+
+.header-logo {
+    width: 140px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.header-logo img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.header-text {
+    flex-grow: 1;
+    text-align: center;
+}
+
+.header-text h1 {
+    font-size: 32px;
+    color: #333;
+    margin: 0 0 10px 0;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.header-text h2 {
+    font-size: 20px;
+    color: #555;
+    margin: 0 0 8px 0;
+    font-weight: normal;
+}
+
+.header-text h3 {
+    font-size: 16px;
+    color: #666;
+    margin: 0;
+    font-weight: normal;
+    font-style: italic;
+}
+
+/* =================== MAIN CONTENT =================== */
+.poster-content {
+    display: flex;
+    padding: 30px 40px 20px 40px;
+    gap: 30px;
+    flex-grow: 1;
+}
+
+.column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* =================== CONTENT BLOCKS =================== */
+.content-block {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.section-title {
+    font-size: 24px;
+    color: #00c476;
+    border-bottom: 3px solid #00c476;
+    padding-bottom: 5px;
+    margin: 0 0 8px 0;
+    font-weight: bold;
+}
+
+.content-block h3 {
+    font-size: 18px;
+    color: #333;
+    margin: 8px 0 5px 0;
+    font-weight: bold;
+}
+
+.content-block p {
+    font-size: 14px;
+    margin: 0;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.content-block ul {
+    padding-left: 25px;
+    margin: 0;
+    list-style-type: disc;
+}
+
+.content-block ul li {
+    font-size: 14px;
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+
+/* =================== FIGURE PLACEHOLDERS =================== */
+.figure-placeholder {
+    width: 100%;
+    min-height: 180px;
+    max-height: 220px;
+    border: 1px solid #ccc;
+    background-color: #fafafa;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.figure-placeholder.large-figure {
+    min-height: 220px;
+    max-height: 280px;
+}
+
+.figure-placeholder.medium-figure {
+    min-height: 180px;
+    max-height: 220px;
+}
+
+.figure-placeholder img {
+    max-width: 100%;
+    max-height: 180px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.figure-placeholder.large-figure img {
+    max-height: 240px;
+}
+
+/* Dual images side by side */
+.figure-placeholder-dual {
+    width: 100%;
+    min-height: 180px;
+    max-height: 220px;
+    border: 1px solid #ccc;
+    background-color: #fafafa;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.dual-images {
+    display: flex;
+    gap: 8px;
+    justify-content: space-between;
+    align-items: flex-start;
+    height: 100%;
+}
+
+.dual-image-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.dual-image-item img {
+    max-width: 100%;
+    max-height: 150px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border: 1px solid #ddd;
+    background-color: white;
+}
+
+.caption-small {
+    font-size: 10px;
+    color: #555;
+    margin-top: 4px;
+    text-align: center;
+    font-style: italic;
+    line-height: 1.2;
+}
+
+.caption {
+    font-size: 11px;
+    color: #555;
+    margin-top: 6px;
+    text-align: center;
+    font-style: italic;
+    line-height: 1.2;
+}
+
+/* =================== METRIC BOXES =================== */
+.metrics-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.metric-box {
+    background-color: #00c476;
+    color: white;
+    text-align: center;
+    padding: 12px 18px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 196, 118, 0.3);
+}
+
+/* =================== FOOTER SECTION =================== */
+.poster-footer {
+    padding: 18px 40px;
+    border-top: 3px solid #00c476;
+    background-color: #f9f9f9;
+    flex-shrink: 0;
+    margin-top: auto;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.qr-code-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.qr-code-container img {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #00c476;
+    border-radius: 6px;
+    padding: 4px;
+    background-color: white;
+}
+
+.qr-label {
+    font-size: 11px;
+    color: #555;
+    font-weight: bold;
+    text-align: center;
+}
+
+.contact-info {
+    flex-grow: 1;
+}
+
+.contact-info p {
+    font-size: 12px;
+    margin: 4px 0;
+    line-height: 1.5;
+}
+
+.contact-info strong {
+    color: #00c476;
+}
+
+/* =================== RESPONSIVE SCALING =================== */
+/* For viewing on smaller screens */
+@media screen and (max-width: 1024px) {
+    .poster-container {
+        width: 100%;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .poster-content {
+        flex-direction: column;
+    }
+
+    .column {
+        width: 100%;
+    }
+}
+
+/* =================== PRINT STYLES =================== */
+@media print {
+    body {
+        background-color: white;
+        padding: 0;
+    }
+
+    .poster-container {
+        width: 841mm;
+        height: 1189mm;
+        border: none;
+        box-shadow: none;
+    }
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A0 Poster - Diabetic Retinopathy Detection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="poster-container">
+
+        <header class="poster-header">
+            <div class="header-logo">
+                <img src="conf_logo_002.png" alt="AI in Health Africa Conference Logo">
+            </div>
+            <div class="header-text">
+                <h1>Automated Diabetic Retinopathy Detection</h1>
+                <h2>Mohamed Alpha, Mukama Francois, Andrew Blayama Stephen</h2>
+                <h3>Electrical and Computer Engineering, Carnegie Mellon University Africa, Kigali, Rwanda</h3>
+            </div>
+        </header>
+
+        <main class="poster-content">
+
+            <!-- COLUMN 1 -->
+            <section class="column">
+                <div class="content-block">
+                    <h2 class="section-title">1. Introduction</h2>
+                    <p>
+                        Diabetic Retinopathy (DR) is a leading cause of preventable blindness globally, especially in
+                        Low- and Middle-Income Countries (LMICs) where specialist access is limited. Traditional fundus
+                        cameras are expensive (USD 20k-50k) and impractical for remote areas.
+                    </p>
+                </div>
+
+                <div class="figure-placeholder">
+                    <img src="signs_diabetic.jpg" alt="Signs of Diabetic Retinopathy in retina">
+                    <p class="caption">Fig. 1. Signs of DR in retina</p>
+                </div>
+
+                <div class="content-block">
+                    <h2 class="section-title">2. Project Objectives</h2>
+                    <ul>
+                        <li>Develop a lightweight, portable deep learning model for edge devices.</li>
+                        <li>Create a user-friendly web interface for healthcare workers.</li>
+                        <li>Evaluate the model for accuracy, efficiency, and robustness.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- COLUMN 2 -->
+            <section class="column">
+                <div class="content-block">
+                    <h2 class="section-title">3. Methodology</h2>
+                    <p>
+                        A complete pipeline was designed for DR screening, from data acquisition to web-based
+                        deployment.
+                    </p>
+                </div>
+
+                <div class="figure-placeholder large-figure">
+                    <img src="pipeline.png" alt="Automated DR Detection Pipeline">
+                    <p class="caption">Fig. 2. DR Detection Pipeline</p>
+                </div>
+
+                <div class="content-block">
+                    <h3>Dataset & Training</h3>
+                    <p>
+                        A balanced dataset of 15,000 images was created from EyePACS, APTOS, and Messidor sources.
+                        Preprocessing included resizing, normalization, and class balancing.
+                    </p>
+                </div>
+
+                <div class="content-block">
+                    <h3>Model Architecture</h3>
+                    <p>MobileNetV2 optimized via:</p>
+                    <ul>
+                        <li>Post-training Quantization</li>
+                        <li>Knowledge Distillation</li>
+                        <li>Structured Pruning</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- COLUMN 3 -->
+            <section class="column">
+                <div class="content-block">
+                    <h2 class="section-title">4. Results</h2>
+                    <p>
+                        The customized MobileNetV2 achieved optimal balance of performance and efficiency.
+                    </p>
+
+                    <div class="metrics-container">
+                        <div class="metric-box">Specificity: 91.58%</div>
+                        <div class="metric-box">Model Size: 8.88 MB</div>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <h2 class="section-title">5. Web Deployment</h2>
+                </div>
+
+                <div class="figure-placeholder medium-figure">
+                    <img src="web-interface.png" alt="Web Interface">
+                    <p class="caption">Fig. 3. Web Interface</p>
+                </div>
+
+                <div class="figure-placeholder medium-figure">
+                    <img src="signs-results.png" alt="Sample Results">
+                    <p class="caption">Fig. 4. Sample Results</p>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="poster-footer">
+            <div class="footer-content">
+                <div class="qr-code-container">
+                    <img src="qr-code.png" alt="QR Code for Contact Information">
+                    <p class="qr-label">Scan for Contact Info</p>
+                </div>
+                <div class="contact-info">
+                    <p><strong>Contact:</strong> malpha@andrew.cmu.edu | fmukama@andrew.cmu.edu |
+                        abstephe@andrew.cmu.edu</p>
+                    <p><strong>Institution:</strong> Carnegie Mellon University Africa, Kigali, Rwanda</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
